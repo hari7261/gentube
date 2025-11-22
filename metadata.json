@@ -1,0 +1,5 @@
+{
+  "name": "GenTube",
+  "description": "A YouTube clone powered by Gemini. Browse AI-generated video feeds, search for any topic to generate results, and even create your own videos using Veo.",
+  "requestFramePermissions": []
+}
